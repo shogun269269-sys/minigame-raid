@@ -26,4 +26,4 @@ ENTER = start, ESC = back to menu.
 - `scripts/` – game manager, menu, HUD, persistence
 - `minigames/` – one script per microgame (extend `Minigame`)
 - `scenes/` – main, menu, game scenes
-- `web/` – exported web build (hosted via GitHub Pages)
+- `web/` build lives in `docs/` and is hosted via GitHub Pages.
